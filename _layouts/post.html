@@ -7,6 +7,8 @@ layout: default
   wherever you put <!-- pull-quote --> )   8. Reader question + signup.
 {%- endcomment -%}
 {%- capture pq -%}{% include pull-quote.html %}{%- endcapture -%}
+{%- comment -%} Links to other websites open in a new tab. {%- endcomment -%}
+{%- assign body = content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' -%}
 <article class="essay">
   <header class="essay-header wrap">
     <div class="essay-meta label">
@@ -26,10 +28,10 @@ layout: default
   {% endif %}
 
   <div class="prose wrap">
-    {% if content contains '<!-- pull-quote -->' %}
-      {{ content | replace: '<!-- pull-quote -->', pq }}
+    {% if body contains '<!-- pull-quote -->' %}
+      {{ body | replace: '<!-- pull-quote -->', pq }}
     {% else %}
-      {{ content }}
+      {{ body }}
       {{ pq }}
     {% endif %}
   </div>

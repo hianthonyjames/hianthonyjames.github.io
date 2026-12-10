@@ -293,6 +293,23 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
   cursor: pointer;
 }
 
+/* Kit form: keep it in the site's colors. Kit sets inline styles, so these need !important. */
+.signup .formkit-submit {
+  background-color: var(--accent) !important;
+  color: var(--on-accent) !important;
+  border-radius: 999px !important;
+  font-family: var(--sans) !important;
+  font-weight: 500 !important;
+}
+.signup .formkit-input {
+  border-color: var(--line) !important;
+  border-radius: 999px !important;
+  background-color: var(--bg) !important;
+  color: var(--head) !important;
+  font-family: var(--sans) !important;
+}
+.signup .formkit-input::placeholder { color: var(--label) !important; }
+
 /* ---------- Footer ---------- */
 
 .site-footer { border-top: 1px solid var(--line); padding: 2.5rem 0 2rem; margin-top: 2rem; }
