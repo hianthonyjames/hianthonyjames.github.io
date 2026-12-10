@@ -12,7 +12,7 @@ title: Home
   <section class="home-section" aria-labelledby="latest-heading">
     <h2 class="label section-label" id="latest-heading">Latest essay</h2>
     {% include essay-card.html post=latest %}
-    <p class="more"><a class="pill-link" href="{{ '/writing/' | relative_url }}">All writing</a></p>
+    <p class="more"><a class="pill-link" href="{{ '/ideas/' | relative_url }}">All essays</a></p>
   </section>
   {% endif %}
 
@@ -20,5 +20,5 @@ title: Home
     {% include signup.html id="home" %}
   </section>
 
-  <p class="home-photo-link label"><a href="{{ '/photography/' | relative_url }}">Photography →</a></p>
+  <p class="home-photo-link label"><a href="{{ '/images/' | relative_url }}">Images →</a></p>
 </div>

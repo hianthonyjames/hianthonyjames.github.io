@@ -3,7 +3,7 @@
     {% unless page.layout == "post" or page.url == "/" %}{% include signup.html id="footer" %}{% endunless %}
     <div class="footer-meta">
       <span>{{ site.handle }}</span>
-      <span>&copy; {{ site.time | date: '%Y' }} {{ site.author }}</span>
+      <span>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</span>
     </div>
   </div>
 </footer>

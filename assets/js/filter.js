@@ -1,4 +1,4 @@
-// Filter pills on the Writing page. No tracking, no outside code.
+// Filter pills on the Ideas page. No tracking, no outside code.
 (function () {
   var bar = document.querySelector('.filters');
   if (!bar) return;

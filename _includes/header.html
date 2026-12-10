@@ -4,8 +4,8 @@
     <nav class="site-nav" aria-label="Main">
       {% assign current = page.url %}
       <a href="{{ '/' | relative_url }}" {% if current == '/' %}aria-current="page"{% endif %}>Home</a>
-      <a href="{{ '/writing/' | relative_url }}" {% if current contains '/writing/' %}aria-current="page"{% endif %}>Writing</a>
-      <a href="{{ '/photography/' | relative_url }}" {% if current == '/photography/' %}aria-current="page"{% endif %}>Photography</a>
+      <a href="{{ '/ideas/' | relative_url }}" {% if current contains '/ideas/' %}aria-current="page"{% endif %}>Ideas</a>
+      <a href="{{ '/images/' | relative_url }}" {% if current == '/images/' %}aria-current="page"{% endif %}>Images</a>
       <a href="{{ '/about/' | relative_url }}" {% if current == '/about/' %}aria-current="page"{% endif %}>About</a>
     </nav>
   </div>

@@ -1,4 +1,4 @@
-/* HiAnthonyJames: Neutral paper with a Gunmetal accent.
+/* hianthonyjames: Neutral paper with a Gunmetal accent.
    Colors and fonts come from brand-foundation.md, section 4. */
 
 :root {
@@ -178,7 +178,7 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
   color: var(--on-accent);
 }
 
-/* ---------- Writing archive ---------- */
+/* ---------- Ideas archive ---------- */
 
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
 .filters[hidden] { display: none; }
@@ -295,7 +295,7 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .site-footer .signup + .footer-meta { margin-top: 1.5rem; }
 .site-footer > .wrap > .footer-meta:first-child { margin-top: 0; }
 
-/* ---------- Photography: the looser room ---------- */
+/* ---------- Images: the looser room ---------- */
 
 .room-photo .page-header { padding-bottom: 1.5rem; }
 .gallery { columns: 3 18rem; column-gap: 1.25rem; padding-bottom: 3rem; }

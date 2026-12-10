@@ -1,7 +1,7 @@
 # Site settings. After changing this file, commit and push; GitHub rebuilds the site.
-title: HiAnthonyJames
+title: hianthonyjames
 author: Anthony James
-handle: "@HiAnthonyJames"
+handle: "@hianthonyjames"
 description: ""   # One sentence for search results and link previews. Fill in once approved.
 
 # The one line under your name on the Home page.
@@ -13,7 +13,7 @@ url: ""
 baseurl: ""
 
 timezone: America/New_York
-permalink: /writing/:title/
+permalink: /ideas/:title/
 
 markdown: kramdown
 plugins:

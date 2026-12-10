@@ -1,6 +1,6 @@
-# HiAnthonyJames website
+# hianthonyjames website
 
-This is the code for the HiAnthonyJames website. GitHub builds it automatically with Jekyll every time something changes on the `main` branch. You don't need to install anything on your computer. Everything below can be done on github.com in your browser.
+This is the code for the hianthonyjames website. GitHub builds it automatically with Jekyll every time something changes on the `main` branch. You don't need to install anything on your computer. Everything below can be done on github.com in your browser.
 
 **Heads up:** this repository is public. Anything you put here, including drafts, can be seen by anyone.
 
@@ -12,7 +12,7 @@ This is the code for the HiAnthonyJames website. GitHub builds it automatically 
 2. Click **Add file**, then **Create new file**.
 3. Name the file with the date and a short title, all lowercase, words joined with dashes, ending in `.md`. For example:
    `2027-01-15-waiting-for-permission.md`
-   The date sets the essay's date. The rest becomes the web address (`/writing/waiting-for-permission/`).
+   The date sets the essay's date. The rest becomes the web address (`/ideas/waiting-for-permission/`).
 4. Paste this block at the very top of the file, then fill it in:
 
    ```
@@ -21,7 +21,7 @@ This is the code for the HiAnthonyJames website. GitHub builds it automatically 
    subtitle: "Your one-line subtitle"
    date: 2027-01-15
    pillar: Personal Development
-   image: /assets/images/your-photo.jpg
+   image: /assets/essays/your-photo.jpg
    image_alt: "A short description of the photo"
    pull_quote: "The line you want pulled out in italics."
    reader_question: "The one question you're asking readers."
@@ -40,7 +40,7 @@ This is the code for the HiAnthonyJames website. GitHub builds it automatically 
    `<!-- pull-quote -->`
    If you leave it out, the pull quote shows after the last paragraph.
 7. Scroll down, click **Commit changes**, then **Commit changes** again.
-8. Wait about a minute, then refresh the site. The new essay shows on Home and Writing.
+8. Wait about a minute, then refresh the site. The new essay shows on Home and Ideas.
 
 **To fix a typo later:** open the file, click the pencil icon, edit, and commit.
 **To take an essay down:** open the file, click the **…** menu, choose **Delete file**, and commit.
@@ -52,23 +52,23 @@ Before you share the site, delete `_posts/2026-12-10-sample-essay-delete-me.md` 
 
 ## Add a photo to an essay
 
-1. Go to the `assets/images` folder.
+1. Go to the `assets/essays` folder.
 2. Click **Add file**, then **Upload files**, and drag your photo in. Use a simple file name with no spaces, like `coffee-shop.jpg`.
 3. Click **Commit changes**.
-4. In the essay, set `image: /assets/images/coffee-shop.jpg`.
+4. In the essay, set `image: /assets/essays/coffee-shop.jpg`.
 
 Tip: photos under about 500 KB load fastest. Most phone photos are bigger, so export at around 2000 pixels wide.
 
 ---
 
-## Add photos to the Photography page
+## Add photos to the Images page
 
-1. Go to the `assets/photos` folder.
+1. Go to the `assets/images` folder.
 2. Click **Add file**, then **Upload files**, and drag your photos in.
-3. Click **Commit changes**. They appear on the Photography page automatically, in file-name order. To control the order, start the names with numbers: `01-pier.jpg`, `02-street.jpg`.
+3. Click **Commit changes**. They appear on the Images page automatically, in file-name order. To control the order, start the names with numbers: `01-pier.jpg`, `02-street.jpg`.
 4. Optional: to add a caption or a description for screen readers, open `_data/photos.yml` and add an entry like the example in that file.
 
-To remove a photo, delete its file from `assets/photos`.
+To remove a photo, delete its file from `assets/images`.
 
 ---
 
@@ -87,8 +87,8 @@ To remove a photo, delete its file from `assets/photos`.
 ## Where things live (for reference)
 
 - `_posts/` your essays
-- `assets/images/` photos used in essays
-- `assets/photos/` Photography page photos
+- `assets/essays/` photos used in essays
+- `assets/images/` Images page photos
 - `_config.yml` site name, positioning line, handle
 - `_includes/kit-form.html` the Kit signup form
 - `about.md` the About page

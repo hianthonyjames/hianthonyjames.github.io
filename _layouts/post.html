@@ -12,7 +12,7 @@ layout: default
     <div class="essay-meta label">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
       {% if page.pillar %}<span aria-hidden="true">·</span>
-      <a href="{{ '/writing/' | relative_url }}?pillar={{ page.pillar | slugify }}">{{ page.pillar }}</a>{% endif %}
+      <a href="{{ '/ideas/' | relative_url }}?pillar={{ page.pillar | slugify }}">{{ page.pillar }}</a>{% endif %}
     </div>
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}

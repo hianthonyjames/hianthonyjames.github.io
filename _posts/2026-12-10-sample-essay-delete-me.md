@@ -3,7 +3,7 @@ title: "Sample essay (delete me)"
 subtitle: "A one-line subtitle sits here."
 date: 2026-12-10
 pillar: Identity
-# image: /assets/images/your-photo.jpg      # optional: one photo of your own
+# image: /assets/essays/your-photo.jpg      # optional: one photo of your own
 # image_alt: "Short description of the photo"
 pull_quote: "This is where the pull quote goes, set in italics."
 reader_question: "This is where the one question for readers goes?"
@@ -19,7 +19,7 @@ This paragraph shows where the question goes: what the moment made you wonder.
 
 ## First section
 
-The exploration runs three to five short sections. This is placeholder text so you can see how a paragraph of body type looks at reading length, with a [link in body text](/writing/) to show how links are underlined.
+The exploration runs three to five short sections. This is placeholder text so you can see how a paragraph of body type looks at reading length, with a [link in body text](/ideas/) to show how links are underlined.
 
 ## Second section
 
