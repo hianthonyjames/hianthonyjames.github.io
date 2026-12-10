@@ -7,6 +7,6 @@ layout: default
     {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
   </header>
   <div class="prose">
-    {{ content }}
+    {{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}
   </div>
 </div>
