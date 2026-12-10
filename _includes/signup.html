@@ -1,0 +1,8 @@
+{%- comment -%}
+  The signup box. It appears on Home, at the end of every essay, and in the footer.
+  The Kit form itself lives in _includes/kit-form.html, so you only paste it once.
+{%- endcomment -%}
+<section class="signup" aria-labelledby="signup-{{ include.id }}">
+  <h2 class="signup-title label" id="signup-{{ include.id }}">Get new essays by email</h2>
+  {% include kit-form.html %}
+</section>

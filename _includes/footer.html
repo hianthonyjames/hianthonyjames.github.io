@@ -1,0 +1,9 @@
+<footer class="site-footer">
+  <div class="wrap">
+    {% unless page.layout == "post" or page.url == "/" %}{% include signup.html id="footer" %}{% endunless %}
+    <div class="footer-meta">
+      <span>{{ site.handle }}</span>
+      <span>&copy; {{ site.time | date: '%Y' }} {{ site.author }}</span>
+    </div>
+  </div>
+</footer>

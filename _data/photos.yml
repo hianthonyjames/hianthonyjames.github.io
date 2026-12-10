@@ -1,0 +1,7 @@
+# OPTIONAL captions for photos in assets/photos/.
+# Every image in that folder shows on the Photography page automatically, newest file name last.
+# To add a caption or alt text (a short description for screen readers), add an entry:
+#
+# - file: sunset-pier.jpg
+#   alt: "Sun going down behind a wooden pier"
+#   caption: "Optional caption shown under the photo"

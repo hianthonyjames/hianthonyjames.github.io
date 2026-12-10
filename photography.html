@@ -1,0 +1,34 @@
+---
+layout: default
+title: Photography
+permalink: /photography/
+body_class: room-photo
+---
+{%- comment -%}
+  Every image in assets/photos/ shows up here automatically.
+  Captions and descriptions are optional: see _data/photos.yml.
+{%- endcomment -%}
+{%- assign exts = ".jpg,.jpeg,.png,.webp,.gif,.JPG,.JPEG,.PNG,.WEBP" | split: "," -%}
+<div class="wrap">
+  <header class="page-header">
+    <h1>Photography</h1>
+  </header>
+</div>
+<div class="wrap-wide">
+  {%- assign count = 0 -%}
+  <div class="gallery">
+    {% for f in site.static_files %}
+      {% if f.path contains '/assets/photos/' and exts contains f.extname %}
+        {%- assign count = count | plus: 1 -%}
+        {%- assign meta = site.data.photos | where: "file", f.name | first -%}
+        <figure class="photo">
+          <img src="{{ f.path | relative_url }}" alt="{{ meta.alt | default: '' }}" loading="lazy">
+          {% if meta.caption %}<figcaption class="caption">{{ meta.caption }}</figcaption>{% endif %}
+        </figure>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if count == 0 %}
+  <p class="empty">[Placeholder: photos coming soon]</p>
+  {% endif %}
+</div>

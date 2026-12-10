@@ -1,0 +1,24 @@
+---
+layout: default
+title: Home
+---
+{%- assign latest = site.posts.first -%}
+<div class="wrap home">
+  <section class="hero">
+    <h1 class="hero-line">{{ site.positioning }}</h1>
+  </section>
+
+  {% if latest %}
+  <section class="home-section" aria-labelledby="latest-heading">
+    <h2 class="label section-label" id="latest-heading">Latest essay</h2>
+    {% include essay-card.html post=latest %}
+    <p class="more"><a class="pill-link" href="{{ '/writing/' | relative_url }}">All writing</a></p>
+  </section>
+  {% endif %}
+
+  <section class="home-section">
+    {% include signup.html id="home" %}
+  </section>
+
+  <p class="home-photo-link label"><a href="{{ '/photography/' | relative_url }}">Photography →</a></p>
+</div>

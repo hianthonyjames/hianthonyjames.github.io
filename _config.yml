@@ -1,0 +1,34 @@
+# Site settings. After changing this file, commit and push; GitHub rebuilds the site.
+title: HiAnthonyJames
+author: Anthony James
+handle: "@HiAnthonyJames"
+description: ""   # One sentence for search results and link previews. Fill in once approved.
+
+# The one line under your name on the Home page.
+# PLACEHOLDER: replace the text between the quotes once you've approved the wording.
+positioning: "[Placeholder: your one-line positioning goes here]"
+
+# Your web address. Leave blank until the domain is set up.
+url: ""
+baseurl: ""
+
+timezone: America/New_York
+permalink: /writing/:title/
+
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# Every essay in _posts/ uses the essay template automatically.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

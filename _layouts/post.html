@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- comment -%}
+  Essay template. Order:
+  1. Title + subtitle   2. Optional photo   3–7. Your text (with the pull quote
+  wherever you put <!-- pull-quote --> )   8. Reader question + signup.
+{%- endcomment -%}
+{%- capture pq -%}{% include pull-quote.html %}{%- endcapture -%}
+<article class="essay">
+  <header class="essay-header wrap">
+    <div class="essay-meta label">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+      {% if page.pillar %}<span aria-hidden="true">·</span>
+      <a href="{{ '/writing/' | relative_url }}?pillar={{ page.pillar | slugify }}">{{ page.pillar }}</a>{% endif %}
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+  </header>
+
+  {% if page.image %}
+  <figure class="essay-image wrap">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}">
+    {% if page.image_caption %}<figcaption class="caption">{{ page.image_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="prose wrap">
+    {% if content contains '<!-- pull-quote -->' %}
+      {{ content | replace: '<!-- pull-quote -->', pq }}
+    {% else %}
+      {{ content }}
+      {{ pq }}
+    {% endif %}
+  </div>
+
+  <footer class="essay-end wrap">
+    {% if page.reader_question %}
+    <div class="reader-question">
+      <p class="label">A question for you</p>
+      <p class="reader-question-text">{{ page.reader_question }}</p>
+    </div>
+    {% endif %}
+    {% include signup.html id="essay" %}
+  </footer>
+</article>
