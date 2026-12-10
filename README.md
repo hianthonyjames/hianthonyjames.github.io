@@ -45,9 +45,6 @@ This is the code for the hianthonyjames website. GitHub builds it automatically 
 **To fix a typo later:** open the file, click the pencil icon, edit, and commit.
 **To take an essay down:** open the file, click the **…** menu, choose **Delete file**, and commit.
 
-### Delete the sample essay
-Before you share the site, delete `_posts/2026-12-10-sample-essay-delete-me.md` the same way.
-
 ---
 
 ## Add a photo to an essay
