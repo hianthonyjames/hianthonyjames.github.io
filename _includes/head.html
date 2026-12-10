@@ -6,7 +6,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 {% feed_meta %}
-{% seo %}
+{%- comment -%} Always use the large preview card on X, including pages that use the default share image. {%- endcomment -%}
+{%- capture seo_tags -%}{% seo %}{%- endcapture -%}
+{{ seo_tags | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' }}
 {%- comment -%} Share image for link previews: the essay's own photo if it has one, otherwise the default card. {%- endcomment -%}
 {%- unless page.image -%}
 <meta property="og:image" content="{{ site.share_image | absolute_url }}">
