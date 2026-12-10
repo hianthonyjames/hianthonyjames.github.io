@@ -1,0 +1,12 @@
+{%- assign post = include.post -%}
+{%- assign pslug = post.pillar | slugify -%}
+<article class="card" data-pillar="{{ pslug }}">
+  <a class="card-link" href="{{ post.url | relative_url }}">
+    <div class="card-meta label">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      {% if post.pillar %}<span aria-hidden="true">·</span><span>{{ post.pillar }}</span>{% endif %}
+    </div>
+    <h3 class="card-title">{{ post.title }}</h3>
+    {% if post.subtitle %}<p class="card-excerpt">{{ post.subtitle }}</p>{% endif %}
+  </a>
+</article>

@@ -1,0 +1,9 @@
+# The four pillars. An essay's "pillar:" must match one of these names exactly.
+- name: Personal Development
+  slug: personal-development
+- name: Business
+  slug: business
+- name: Identity
+  slug: identity
+- name: Philosophy
+  slug: philosophy

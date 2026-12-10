@@ -1,0 +1,39 @@
+# Site settings. After changing this file, commit and push; GitHub rebuilds the site.
+title: hianthonyjames
+author: Anthony James
+handle: "@hianthonyjames"
+description: ""   # One sentence for search results and link previews. Fill in once approved.
+
+# The two lines at the top of the Home page. Each shows on its own line.
+tagline: "Observe. Record. Repeat."
+positioning: "Essays on closing the gap between who I am and who I want to be."
+
+# Link-preview image for pages and essays without their own photo.
+share_image: /assets/share-default.png
+twitter:
+  card: summary_large_image
+
+# Your web address. Leave blank until the domain is set up.
+url: ""
+baseurl: ""
+
+timezone: America/New_York
+permalink: /ideas/:title/
+
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# Every essay in _posts/ uses the essay template automatically.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

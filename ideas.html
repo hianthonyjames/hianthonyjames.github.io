@@ -1,0 +1,28 @@
+---
+layout: default
+title: Ideas
+permalink: /ideas/
+scripts:
+  - /assets/js/filter.js
+---
+<div class="wrap">
+  <header class="page-header">
+    <h1>Ideas</h1>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filter by pillar" hidden>
+    <button type="button" class="pill" data-filter="all" aria-pressed="true">All</button>
+    {% for p in site.data.pillars %}
+    <button type="button" class="pill" data-filter="{{ p.slug }}" aria-pressed="false">{{ p.name }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="archive">
+    {% for post in site.posts %}
+      {% include essay-card.html post=post %}
+    {% else %}
+      <p class="empty">No essays yet.</p>
+    {% endfor %}
+    <p class="empty" data-empty hidden>No essays in this pillar yet.</p>
+  </div>
+</div>
