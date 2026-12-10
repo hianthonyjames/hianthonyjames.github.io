@@ -13,8 +13,8 @@ share_image: /assets/share-default.png
 twitter:
   card: summary_large_image
 
-# Your web address. Leave blank until the domain is set up.
-url: ""
+# Your web address. Used for full links in share previews.
+url: "https://hianthonyjames.com"
 baseurl: ""
 
 timezone: America/New_York
