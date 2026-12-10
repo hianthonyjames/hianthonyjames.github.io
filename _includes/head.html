@@ -7,3 +7,10 @@
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 {% feed_meta %}
 {% seo %}
+{%- comment -%} Share image for link previews: the essay's own photo if it has one, otherwise the default card. {%- endcomment -%}
+{%- unless page.image -%}
+<meta property="og:image" content="{{ site.share_image | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="{{ site.share_image | absolute_url }}">
+{%- endunless %}

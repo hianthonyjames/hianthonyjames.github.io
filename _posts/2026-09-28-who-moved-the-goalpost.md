@@ -3,9 +3,6 @@ title: "Who moved the goalpost?"
 subtitle: "On waiting for permission to start, finish lines that keep moving, and why I'm the one moving both."
 date: 2026-09-28
 pillar: Personal Development
-image: /assets/essays/goalpost.jpg
-image_alt: "Schuylkill Banks Boardwalk"
-image_caption: "Schuylkill Banks Boardwalk."
 ---
 
 I've always told myself, “I'll be \_\_\_\_ when \_\_\_\_.”

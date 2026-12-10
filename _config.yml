@@ -8,6 +8,11 @@ description: ""   # One sentence for search results and link previews. Fill in o
 tagline: "Observe. Record. Repeat."
 positioning: "Closing open loops."
 
+# Link-preview image for pages and essays without their own photo.
+share_image: /assets/share-default.png
+twitter:
+  card: summary_large_image
+
 # Your web address. Leave blank until the domain is set up.
 url: ""
 baseurl: ""

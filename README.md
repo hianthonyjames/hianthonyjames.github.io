@@ -30,6 +30,7 @@ This is the code for the hianthonyjames website. GitHub builds it automatically 
 
    - `pillar` must be exactly one of: `Personal Development`, `Business`, `Identity`, `Philosophy`.
    - `image`, `image_alt`, `pull_quote` and `reader_question` are optional. Delete any line you don't need.
+   - No `image` line means no photo on the essay. When someone shares the link, the preview uses the default hianthonyjames card (`assets/share-default.png`) instead.
    - Keep the quotation marks around text.
 5. Under the second `---`, paste your essay. Formatting:
    - A blank line between paragraphs.
