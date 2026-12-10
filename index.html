@@ -9,6 +9,10 @@ title: Home
     <p class="hero-positioning">{{ site.positioning }}</p>
   </section>
 
+  <section class="home-signup">
+    {% include signup.html id="home" %}
+  </section>
+
   {% if latest %}
   <section class="home-section" aria-labelledby="latest-heading">
     <h2 class="label section-label" id="latest-heading">Latest essay</h2>
@@ -16,10 +20,6 @@ title: Home
     <p class="more"><a class="pill-link" href="{{ '/ideas/' | relative_url }}">All essays</a></p>
   </section>
   {% endif %}
-
-  <section class="home-section">
-    {% include signup.html id="home" %}
-  </section>
 
   <p class="home-photo-link label"><a href="{{ '/images/' | relative_url }}">Images →</a></p>
 </div>
