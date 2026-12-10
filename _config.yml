@@ -4,9 +4,9 @@ author: Anthony James
 handle: "@hianthonyjames"
 description: ""   # One sentence for search results and link previews. Fill in once approved.
 
-# The one line under your name on the Home page.
-# PLACEHOLDER: replace the text between the quotes once you've approved the wording.
-positioning: "[Placeholder: your one-line positioning goes here]"
+# The two lines at the top of the Home page. Each shows on its own line.
+tagline: "Observe. Record. Repeat."
+positioning: "Closing open loops."
 
 # Your web address. Leave blank until the domain is set up.
 url: ""

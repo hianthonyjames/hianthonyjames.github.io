@@ -5,7 +5,8 @@ title: Home
 {%- assign latest = site.posts.first -%}
 <div class="wrap home">
   <section class="hero">
-    <h1 class="hero-line">{{ site.positioning }}</h1>
+    <h1 class="hero-line">{{ site.tagline }}</h1>
+    <p class="hero-positioning">{{ site.positioning }}</p>
   </section>
 
   {% if latest %}
