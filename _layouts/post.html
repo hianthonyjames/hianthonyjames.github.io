@@ -4,7 +4,7 @@ layout: default
 {%- comment -%}
   Essay template. Order:
   1. Title + subtitle   2. Optional photo   3–7. Your text (with the pull quote
-  wherever you put <!-- pull-quote --> )   8. Reader question + signup.
+  wherever you put <!-- pull-quote --> )   8. Reader question + Subscribe button.
 {%- endcomment -%}
 {%- capture pq -%}{% include pull-quote.html %}{%- endcapture -%}
 {%- comment -%} Links to other websites open in a new tab. {%- endcomment -%}
@@ -43,6 +43,6 @@ layout: default
       <p class="reader-question-text">{{ page.reader_question }}</p>
     </div>
     {% endif %}
-    {% include signup.html id="essay" %}
+    <p class="essay-subscribe">{% include subscribe-button.html %}</p>
   </footer>
 </article>

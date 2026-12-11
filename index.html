@@ -9,9 +9,7 @@ title: Home
     <p class="hero-positioning">{{ site.positioning }}</p>
   </section>
 
-  <section class="home-signup">
-    {% include signup.html id="home" %}
-  </section>
+  <p class="home-signup">{% include subscribe-button.html %}</p>
 
   {% if latest %}
   <section class="home-section" aria-labelledby="latest-heading">

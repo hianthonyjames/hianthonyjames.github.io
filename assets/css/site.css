@@ -155,7 +155,7 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
   margin: 1.1rem 0 0;
 }
 
-.home-signup { padding: 0 0 2.5rem; }
+.home-signup { margin: 0; padding: 0 0 2.5rem; }
 .home-section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .section-label { margin-bottom: 1rem; }
 .more { margin: 1.25rem 0 0; }
@@ -259,7 +259,9 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
   border-radius: var(--radius);
   padding: 1.5rem;
 }
-.signup-title { margin: 0 0 1rem; }
+.essay-subscribe { margin: 0; padding-top: .5rem; }
+.reader-question + .essay-subscribe { padding-top: 0; }
+.subscribe-spacer { height: 4rem; }
 
 .kit-placeholder, .placeholder-block {
   border: 1px dashed var(--label);
@@ -318,8 +320,8 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
   font-family: var(--sans); font-size: .8125rem; color: var(--label);
   margin-top: 1.5rem;
 }
-.site-footer .signup + .footer-meta { margin-top: 1.5rem; }
-.site-footer > .wrap > .footer-meta:first-child { margin-top: 0; }
+.site-footer .footer-meta { margin-top: 0; align-items: center; }
+.footer-subscribe { color: var(--accent); font-weight: 500; }
 
 /* ---------- Images: the looser room ---------- */
 
