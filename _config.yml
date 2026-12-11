@@ -8,6 +8,19 @@ description: ""   # One sentence for search results and link previews. Fill in o
 tagline: "Observe. Record. Repeat."
 positioning: "Essays on closing the gap between who I am and who I want to be."
 
+# Footer. Each column only shows once it has something in it.
+footer:
+  # "Stay in touch" band. SUGGESTED wording: replace with your own.
+  stay_in_touch: "Get new essays by email."
+  # Elsewhere: add your profiles, one per line, like:
+  #   - name: X
+  #     url: https://x.com/hianthonyjames
+  elsewhere: []
+  # Write to me: the email address to show. Leave "" to hide.
+  email: ""
+  # Based in: the place to show. Leave "" to hide.
+  location: ""
+
 # Link-preview image for pages and essays without their own photo.
 share_image: /assets/share-default.png
 twitter:
