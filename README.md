@@ -76,7 +76,7 @@ To remove a photo, delete its file from `assets/images`.
 |---|---|---|
 | Tagline and positioning line on Home | `tagline:` and `positioning:` in `_config.yml` | Done |
 | Site description for search results | `description:` in `_config.yml` | Empty |
-| Kit signup form | `_includes/kit-form.html` (one file feeds all three spots) | Added, test signup pending |
+| Kit signup form | `_includes/kit-form.html`, shown on the Subscribe page (`subscribe.html`) | Done |
 | About page | `about.md` | Placeholder |
 | Your domain | Set up together, step by step | Not started |
 
@@ -88,7 +88,8 @@ To remove a photo, delete its file from `assets/images`.
 - `assets/essays/` photos used in essays
 - `assets/images/` Images page photos
 - `_config.yml` site name, positioning line, handle
-- `_includes/kit-form.html` the Kit signup form
+- `_includes/kit-form.html` the Kit signup form (shown on the Subscribe page)
+- `subscribe.html` the Subscribe page, reached from the Subscribe buttons, not the menu
 - `about.md` the About page
 - `assets/css/site.css` colors, fonts and layout
 - `_layouts/post.html` the essay template

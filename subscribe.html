@@ -1,0 +1,19 @@
+---
+layout: default
+title: Subscribe
+permalink: /subscribe/
+---
+{%- comment -%}
+  The Subscribe page. It isn't in the menu; visitors reach it from the
+  Subscribe buttons. The Kit form comes from _includes/kit-form.html.
+{%- endcomment -%}
+<div class="wrap">
+  <header class="page-header">
+    <h1>Subscribe</h1>
+    <p class="subtitle">Get new essays by email.</p>
+  </header>
+  <section class="signup" aria-label="Email signup">
+    {% include kit-form.html %}
+  </section>
+  <div class="subscribe-spacer"></div>
+</div>

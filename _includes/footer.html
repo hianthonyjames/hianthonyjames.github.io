@@ -1,8 +1,8 @@
 <footer class="site-footer">
   <div class="wrap">
-    {% unless page.layout == "post" or page.url == "/" %}{% include signup.html id="footer" %}{% endunless %}
     <div class="footer-meta">
       <span>{{ site.handle }}</span>
+      {% unless page.url == "/subscribe/" %}<a class="footer-subscribe" href="{{ '/subscribe/' | relative_url }}">Subscribe</a>{% endunless %}
       <span>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</span>
     </div>
   </div>
