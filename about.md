@@ -12,7 +12,7 @@ I've had a few pit stops, detours, and changes in direction.
 
 Along the way, I’ve developed an interest in entrepreneurship, psychology, and understanding how people think and make decisions, myself in particular.
 
-Basically just trying to finding my footing
+Basically just trying to find my footing.
 
 These days, my interests revolve around photography and writing.
 
