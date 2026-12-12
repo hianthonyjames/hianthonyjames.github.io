@@ -202,6 +202,14 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .hero-pillars a:hover { color: var(--head); }
 .home-section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .section-label { margin-bottom: 1rem; }
+/* Home labels "Latest" and "Images" match the pillar row: small, spaced capitals. */
+.section-label, .home-photo-link {
+  font-size: .7rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.home-photo-link a { text-decoration: none; }
+.home-photo-link a:hover { color: var(--head); }
+.card-meta { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; }
+.more .pill-link { text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; padding: .95rem 1.5rem; }
 .more { margin: 1.25rem 0 0; }
 .home-photo-link { padding: 1.5rem 0 3rem; border-top: 1px solid var(--line); margin: 0; }
 .home-photo-link a { color: var(--label); text-decoration: none; }
@@ -370,11 +378,11 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .footer-band-cta { margin: 0; }
 
 .footer-index { padding: clamp(2.5rem, 7vw, 4rem) 0 2.5rem; }
-.footer-index-title { font-size: clamp(2.4rem, 7vw, 3.6rem); letter-spacing: -0.03em; }
+.footer-index-title { font-size: clamp(1.25rem, 6.4vw, 2.8rem); letter-spacing: -0.03em; white-space: nowrap; }
 .footer-index-sub { font-family: var(--serif); font-size: clamp(1.15rem, 2.6vw, 1.4rem); color: var(--body); margin: .4rem 0 0; }
 
 .footer-cols {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1.75rem 2rem;
+  display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1.75rem 2rem;
   margin-top: clamp(2rem, 6vw, 3.5rem); padding-top: 1.5rem; border-top: 1px solid var(--head);
   font-family: var(--sans); font-size: .8125rem; color: var(--label);
 }
@@ -385,9 +393,17 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .footer-col ul { list-style: none; margin: 0; padding: 0; }
 .footer-col li, .footer-col p { margin: 0 0 .6rem; }
 .footer-col a { color: var(--accent); text-underline-offset: 3px; }
+/* Navigate and Elsewhere links match the menu and pillar row: small, spaced capitals. */
+nav.footer-col a, .footer-col-caps a { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--label); text-decoration: none; }
+nav.footer-col a:hover, .footer-col-caps a:hover { color: var(--head); }
+.footer-copy { font-family: var(--sans); font-size: .6875rem; color: var(--label); opacity: .75; text-align: center; margin: clamp(3rem, 8vw, 4.5rem) 0 0; }
 
 @media (max-width: 600px) {
   .footer-band-inner { grid-template-columns: 1fr; }
+  .footer-cols { grid-template-columns: repeat(2, auto); justify-content: start; gap: 1.75rem 3rem; }
+}
+@media (max-width: 359px) {
+  .footer-cols { grid-template-columns: 1fr; }
 }
 
 /* ---------- Images: the looser room ---------- */

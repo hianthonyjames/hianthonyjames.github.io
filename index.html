@@ -13,7 +13,7 @@ title: Home
     <h1 class="hero-line">{{ tl }}</h1>
     <p class="hero-positioning">{{ site.positioning }}</p>
     <p class="hero-actions">
-      {% if latest %}<a class="button hero-button" href="{{ latest.url | relative_url }}">Read the latest essay</a>{% endif %}
+      {% if latest %}<a class="button hero-button" href="{{ latest.url | relative_url }}">Read the latest</a>{% endif %}
       <a class="pill-link hero-button" href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
     </p>
     <ul class="hero-pillars" aria-label="Pillars">
@@ -23,9 +23,9 @@ title: Home
 
   {% if latest %}
   <section class="home-section" aria-labelledby="latest-heading">
-    <h2 class="label section-label" id="latest-heading">Latest essay</h2>
+    <h2 class="label section-label" id="latest-heading">Latest</h2>
     {% include essay-card.html post=latest %}
-    <p class="more"><a class="pill-link" href="{{ '/ideas/' | relative_url }}">All essays</a></p>
+    <p class="more"><a class="pill-link" href="{{ '/ideas/' | relative_url }}">All ideas</a></p>
   </section>
   {% endif %}
 

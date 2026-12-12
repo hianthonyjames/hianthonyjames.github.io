@@ -12,8 +12,8 @@
 
   <section class="footer-index" aria-labelledby="where-next">
     <div class="wrap">
-      <h2 id="where-next" class="footer-index-title">Where to next?</h2>
-      <p class="footer-index-sub">A few places to continue exploring</p>
+      <h2 id="where-next" class="footer-index-title">Figuring it out. More or less.</h2>
+      <p class="footer-index-sub">Here's where else to find me.</p>
 
       <div class="footer-cols">
         <nav class="footer-col" aria-label="Footer">
@@ -26,7 +26,7 @@
           </ul>
         </nav>
         {% if f.elsewhere and f.elsewhere.size > 0 %}
-        <div class="footer-col">
+        <div class="footer-col footer-col-caps">
           <h3 class="footer-col-title">Elsewhere</h3>
           <ul>
             {% for l in f.elsewhere %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a></li>{% endfor %}
@@ -45,9 +45,10 @@
           <p>{{ f.location }}</p>
           {% endif %}
           <p>{{ site.handle }}</p>
-          <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
         </div>
       </div>
+
+      <p class="footer-copy">&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
     </div>
   </section>
 </footer>
