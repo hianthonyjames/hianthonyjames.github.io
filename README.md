@@ -77,7 +77,7 @@ To remove a photo, delete its file from `assets/images`.
 | Tagline and positioning line on Home | `tagline:` and `positioning:` in `_config.yml` | Done |
 | Site description for search results | `description:` in `_config.yml` | Empty |
 | Kit signup form | `_includes/kit-form.html`, shown on the Subscribe page (`subscribe.html`) | Done |
-| About page | `about.md` | Placeholder |
+| About page | `about.md` | Done |
 | Your domain | Set up together, step by step | Not started |
 
 ---
