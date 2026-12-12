@@ -5,11 +5,21 @@ title: Home
 {%- assign latest = site.posts.first -%}
 <div class="wrap home">
   <section class="hero">
-    <h1 class="hero-line">{{ site.tagline }}</h1>
+    {%- assign tl = site.tagline -%}
+    {%- if site.tagline_italic and site.tagline_italic != "" -%}
+      {%- capture em -%}<em>{{ site.tagline_italic }}</em>{%- endcapture -%}
+      {%- assign tl = tl | replace: site.tagline_italic, em -%}
+    {%- endif %}
+    <h1 class="hero-line">{{ tl }}</h1>
     <p class="hero-positioning">{{ site.positioning }}</p>
+    <p class="hero-actions">
+      {% if latest %}<a class="button hero-button" href="{{ latest.url | relative_url }}">Read the latest essay</a>{% endif %}
+      <a class="pill-link hero-button" href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+    </p>
+    <ul class="hero-pillars" aria-label="Pillars">
+      {% for p in site.data.pillars %}<li><a href="{{ '/ideas/' | relative_url }}?pillar={{ p.slug }}">{{ p.name }}</a></li>{% endfor %}
+    </ul>
   </section>
-
-  <p class="home-signup">{% include subscribe-button.html %}</p>
 
   {% if latest %}
   <section class="home-section" aria-labelledby="latest-heading">

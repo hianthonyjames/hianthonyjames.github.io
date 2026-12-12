@@ -6,7 +6,9 @@ description: ""   # One sentence for search results and link previews. Fill in o
 
 # The two lines at the top of the Home page. Each shows on its own line.
 tagline: "Observe. Record. Repeat."
-positioning: "Essays on closing the gap between who I am and who I want to be."
+# The word (or words) in the tagline shown in italics on Home. SUGGESTION: change or leave "" for none.
+tagline_italic: "Repeat."
+positioning: "I write about personal development, business, identity, and philosophy: the work of becoming while trying to close the gap between who I am and who I want to be."
 
 # Footer. Each column only shows once it has something in it.
 footer:
