@@ -1,9 +1,53 @@
+{%- assign f = site.footer -%}
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-meta">
-      <span>{{ site.handle }}</span>
-      {% unless page.url == "/subscribe/" %}<a class="footer-subscribe" href="{{ '/subscribe/' | relative_url }}">Subscribe</a>{% endunless %}
-      <span>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</span>
+  {% unless page.url == "/subscribe/" %}
+  <section class="footer-band" aria-labelledby="stay-in-touch">
+    <div class="wrap footer-band-inner">
+      <h2 id="stay-in-touch" class="footer-band-title">Stay in touch</h2>
+      <p class="footer-band-text">{{ f.stay_in_touch }}</p>
+      <p class="footer-band-cta">{% include subscribe-button.html %}</p>
     </div>
-  </div>
+  </section>
+  {% endunless %}
+
+  <section class="footer-index" aria-labelledby="where-next">
+    <div class="wrap">
+      <h2 id="where-next" class="footer-index-title">Where to next?</h2>
+      <p class="footer-index-sub">A few places to continue exploring</p>
+
+      <div class="footer-cols">
+        <nav class="footer-col" aria-label="Footer">
+          <h3 class="footer-col-title">Navigate</h3>
+          <ul>
+            <li><a href="{{ '/ideas/' | relative_url }}">Ideas</a></li>
+            <li><a href="{{ '/images/' | relative_url }}">Images</a></li>
+            <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+            <li><a href="{{ '/subscribe/' | relative_url }}">Subscribe</a></li>
+          </ul>
+        </nav>
+        {% if f.elsewhere and f.elsewhere.size > 0 %}
+        <div class="footer-col">
+          <h3 class="footer-col-title">Elsewhere</h3>
+          <ul>
+            {% for l in f.elsewhere %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a></li>{% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+        {% if f.email != "" and f.email %}
+        <div class="footer-col">
+          <h3 class="footer-col-title">Write to me</h3>
+          <ul><li><a href="mailto:{{ f.email }}">{{ f.email }}</a></li></ul>
+        </div>
+        {% endif %}
+        <div class="footer-col">
+          {% if f.location != "" and f.location %}
+          <h3 class="footer-col-title">Home</h3>
+          <p>{{ f.location }}</p>
+          {% endif %}
+          <p>{{ site.handle }}</p>
+          <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </footer>
