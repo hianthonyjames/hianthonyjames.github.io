@@ -202,6 +202,14 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .hero-pillars a:hover { color: var(--head); }
 .home-section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .section-label { margin-bottom: 1rem; }
+/* Home labels "Latest" and "Images" match the pillar row: small, spaced capitals. */
+.section-label, .home-photo-link {
+  font-size: .7rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.home-photo-link a { text-decoration: none; }
+.home-photo-link a:hover { color: var(--head); }
+.card-meta { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; }
+.more .pill-link { text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; padding: .95rem 1.5rem; }
 .more { margin: 1.25rem 0 0; }
 .home-photo-link { padding: 1.5rem 0 3rem; border-top: 1px solid var(--line); margin: 0; }
 .home-photo-link a { color: var(--label); text-decoration: none; }
@@ -385,6 +393,9 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); }
 .footer-col ul { list-style: none; margin: 0; padding: 0; }
 .footer-col li, .footer-col p { margin: 0 0 .6rem; }
 .footer-col a { color: var(--accent); text-underline-offset: 3px; }
+/* Navigate and Elsewhere links match the menu and pillar row: small, spaced capitals. */
+nav.footer-col a, .footer-col-caps a { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--label); text-decoration: none; }
+nav.footer-col a:hover, .footer-col-caps a:hover { color: var(--head); }
 .footer-copy { font-family: var(--sans); font-size: .6875rem; color: var(--label); opacity: .75; text-align: center; margin: clamp(3rem, 8vw, 4.5rem) 0 0; }
 
 @media (max-width: 600px) {

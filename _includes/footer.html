@@ -26,7 +26,7 @@
           </ul>
         </nav>
         {% if f.elsewhere and f.elsewhere.size > 0 %}
-        <div class="footer-col">
+        <div class="footer-col footer-col-caps">
           <h3 class="footer-col-title">Elsewhere</h3>
           <ul>
             {% for l in f.elsewhere %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a></li>{% endfor %}
